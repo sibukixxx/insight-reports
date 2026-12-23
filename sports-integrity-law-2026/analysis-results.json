@@ -1,0 +1,600 @@
+{
+  "contractVersion": "1",
+  "subjectId": "proj_581b1fed1ed33511",
+  "analysisId": "ana_b79aac7bd2ab6203",
+  "observations": [
+    {
+      "observationId": "obs_86e0d56a4e618965",
+      "documentId": "doc_2f39cf2e00fc4137",
+      "externalRef": "bill-text",
+      "quote": "試合等関係者は不正操作をしてはならない。何人も、試合等関係者に対し不正操作を要求・依頼・教唆してはならない。",
+      "startOffset": 612,
+      "endOffset": 666,
+      "behavior": "第4条は、試合等関係者による不正操作の禁止と、何人に対しても不正操作の要求・依頼・教唆の禁止を定めている。",
+      "topic": "禁止規定"
+    },
+    {
+      "observationId": "obs_427264ff6f46bfe9",
+      "documentId": "doc_2f39cf2e00fc4137",
+      "externalRef": "bill-text",
+      "quote": "罰則の規定は条文にない。",
+      "startOffset": 666,
+      "endOffset": 678,
+      "behavior": "要旨は、第4条の禁止に対する罰則規定が条文にないと記している。",
+      "topic": "罰則の有無"
+    },
+    {
+      "observationId": "obs_be1f9f4560f47500",
+      "documentId": "doc_2f39cf2e00fc4137",
+      "externalRef": "bill-text",
+      "quote": "自己又は第三者の不正な利益を図る目的で、試合等の経過若しくは結果に不当な影響を及ぼす行為をし、又はそのために相当の行為をしないこと。",
+      "startOffset": 320,
+      "endOffset": 386,
+      "behavior": "第2条は、不正操作を、不正な利益を図る目的で試合等の経過・結果に不当な影響を及ぼす行為、またはそのために相当の行為をしないことと定義している。",
+      "topic": "不正操作の定義"
+    },
+    {
+      "observationId": "obs_fa14bf6109391111",
+      "documentId": "doc_2f39cf2e00fc4137",
+      "externalRef": "bill-text",
+      "quote": "「不正操作関連違法行為等」には、不正操作を誘発するおそれのある賭博、不正操作をさせるための脅迫、試合等に影響を及ぼす目的のインターネット上の誹謗中傷等が含まれる。",
+      "startOffset": 386,
+      "endOffset": 467,
+      "behavior": "第2条は、不正操作関連違法行為等に、賭博、脅迫、ネット上の誹謗中傷等が含まれると定めている。",
+      "topic": "関連違法行為等の範囲"
+    },
+    {
+      "observationId": "obs_3841316dab596f7e",
+      "documentId": "doc_2f39cf2e00fc4137",
+      "externalRef": "bill-text",
+      "quote": "「試合等関係者」は選手、監督・コーチ、審判員、スポーツ団体の役職員その他経過・結果に影響を及ぼし得る者。",
+      "startOffset": 467,
+      "endOffset": 519,
+      "behavior": "第2条は、試合等関係者に選手、監督・コーチ、審判員、団体役職員その他影響を及ぼし得る者を含めている。",
+      "topic": "試合等関係者の範囲"
+    },
+    {
+      "observationId": "obs_92ddb7d596709c5c",
+      "documentId": "doc_2f39cf2e00fc4137",
+      "externalRef": "bill-text",
+      "quote": "スポーツ団体の自主性・自律性の確保。スポーツの多様性への配慮。",
+      "startOffset": 569,
+      "endOffset": 600,
+      "behavior": "第3条は、基本理念として団体の自主性・自律性の確保とスポーツの多様性への配慮を挙げている。",
+      "topic": "基本理念"
+    },
+    {
+      "observationId": "obs_2527c179c8df00f7",
+      "documentId": "doc_2f39cf2e00fc4137",
+      "externalRef": "bill-text",
+      "quote": "文部科学大臣が基本方針を定め、関係行政機関の長に協議し、公表する。",
+      "startOffset": 775,
+      "endOffset": 808,
+      "behavior": "第11条は、文部科学大臣が基本方針を定め、関係行政機関の長との協議と公表を行うとしている。",
+      "topic": "基本方針"
+    },
+    {
+      "observationId": "obs_d12bebb658a84761",
+      "documentId": "doc_2f39cf2e00fc4137",
+      "externalRef": "bill-text",
+      "quote": "国は不正操作に関する通報・相談体制を整備する。通報・相談者が不利益な取扱いを受けないよう配慮する。",
+      "startOffset": 817,
+      "endOffset": 866,
+      "behavior": "第12条は、国による通報・相談体制の整備と、通報・相談者への不利益取扱いに対する配慮を定めている。",
+      "topic": "通報・相談体制"
+    },
+    {
+      "observationId": "obs_94657abde301d4e2",
+      "documentId": "doc_2f39cf2e00fc4137",
+      "externalRef": "bill-text",
+      "quote": "国の行政機関、日本スポーツ振興センター、スポーツ団体の間の情報共有（個人情報保護に配慮",
+      "startOffset": 875,
+      "endOffset": 918,
+      "behavior": "第13条は、国の行政機関、日本スポーツ振興センター、スポーツ団体の間の情報共有を定め、個人情報保護への配慮を付している。",
+      "topic": "情報共有"
+    },
+    {
+      "observationId": "obs_1f184838c5d554f5",
+      "documentId": "doc_2f39cf2e00fc4137",
+      "externalRef": "bill-text",
+      "quote": "競技規則等の整備・周知、不正操作や兆候を発見する仕組みの整備促進、違反者への適正かつ厳格な取扱いの確保支援",
+      "startOffset": 941,
+      "endOffset": 994,
+      "behavior": "第14条は、団体の規則整備・周知、発見の仕組みの整備促進、違反者への適正かつ厳格な取扱いの確保支援を挙げている。",
+      "topic": "スポーツ団体への取組促進"
+    },
+    {
+      "observationId": "obs_13565d4a032aa159",
+      "documentId": "doc_2f39cf2e00fc4137",
+      "externalRef": "bill-text",
+      "quote": "情報の収集・整理・分析・提供、体制整備、取締りの強化、スポーツ団体への支援",
+      "startOffset": 1039,
+      "endOffset": 1076,
+      "behavior": "第15条は、関連違法行為等への対策として、情報の収集・分析・提供、体制整備、取締り強化、団体への支援を挙げている。",
+      "topic": "関連違法行為対策"
+    },
+    {
+      "observationId": "obs_e99459095820e2a7",
+      "documentId": "doc_2f39cf2e00fc4137",
+      "externalRef": "bill-text",
+      "quote": "政府に文部科学省・法務省・警察庁等の職員で構成する「スポーツ競技不正対策推進会議」を設置し連絡調整を行う。",
+      "startOffset": 1158,
+      "endOffset": 1211,
+      "behavior": "第18条は、文科省・法務省・警察庁等の職員で構成する推進会議を政府に設置し、連絡調整を行うとしている。",
+      "topic": "国の推進体制"
+    },
+    {
+      "observationId": "obs_0f7d913bd68641e7",
+      "documentId": "doc_2f39cf2e00fc4137",
+      "externalRef": "bill-text",
+      "quote": "関係行政機関は、センター・スポーツ団体等で構成する「スポーツ競技不正対策推進関係者会議」を設け意見を聴く。",
+      "startOffset": 1211,
+      "endOffset": 1264,
+      "behavior": "第18条は、センター・スポーツ団体等で構成する関係者会議を設け、意見を聴くとしている。",
+      "topic": "関係者会議"
+    },
+    {
+      "observationId": "obs_092302ac50824c42",
+      "documentId": "doc_2f39cf2e00fc4137",
+      "externalRef": "bill-text",
+      "quote": "政府は必要な財政措置等を講ずるよう努める",
+      "startOffset": 744,
+      "endOffset": 764,
+      "behavior": "第5条〜第10条の要旨は、政府が必要な財政措置等を講ずる努力義務を負うとしている。",
+      "topic": "財政措置"
+    },
+    {
+      "observationId": "obs_bb730e70eb8803e7",
+      "documentId": "doc_2f39cf2e00fc4137",
+      "externalRef": "bill-text",
+      "quote": "令和9年（2027年）4月1日から施行する",
+      "startOffset": 1271,
+      "endOffset": 1292,
+      "behavior": "附則は、施行日を令和9年(2027年)4月1日と定めている。",
+      "topic": "施行日"
+    },
+    {
+      "observationId": "obs_332f20b7a2ca51d4",
+      "documentId": "doc_2f39cf2e00fc4137",
+      "externalRef": "bill-text",
+      "quote": "国の責務、地方公共団体の責務、スポーツ団体の努力、試合等関係者の努力、関係者の連携・協働",
+      "startOffset": 691,
+      "endOffset": 735,
+      "behavior": "第5条〜第10条は、国・地方公共団体の責務と、団体・試合等関係者の努力、関係者の連携・協働を定めている。",
+      "topic": "団体・選手の努力義務"
+    },
+    {
+      "observationId": "obs_5c2bd060a0ec1159",
+      "documentId": "doc_2f39cf2e00fc4137",
+      "externalRef": "bill-text",
+      "quote": "普及啓発、試合等関係者への情報提供・研修機会の確保。",
+      "startOffset": 1087,
+      "endOffset": 1113,
+      "behavior": "第16条は、普及啓発と試合等関係者への情報提供・研修機会の確保を定めている。第17条は外国政府・国際機関等との情報交換を含む国際協調を定めている。",
+      "topic": "研修・国際協調"
+    },
+    {
+      "observationId": "obs_151d05d9fb1af210",
+      "documentId": "doc_2f39cf2e00fc4137",
+      "externalRef": "bill-text",
+      "quote": "紛争解決の中立・迅速・適正への配慮。",
+      "startOffset": 996,
+      "endOffset": 1014,
+      "behavior": "第14条は、紛争解決の中立・迅速・適正への配慮を定めている。",
+      "topic": "紛争解決"
+    },
+    {
+      "observationId": "obs_2ae3d63390c0108c",
+      "documentId": "doc_e21f901ce4c48097",
+      "externalRef": "passage-news",
+      "quote": "「スポーツ競技不正対策推進法」（報道上の略称「スポーツ不正対策法」）が2026年12月23日、参議院本会議で可決・成立した。",
+      "startOffset": 237,
+      "endOffset": 299,
+      "behavior": "法律が2026年12月23日に参議院本会議で可決・成立したと報じられている",
+      "topic": "成立"
+    },
+    {
+      "observationId": "obs_3457a1c2084f89b0",
+      "documentId": "doc_e21f901ce4c48097",
+      "externalRef": "passage-news",
+      "quote": "背景として、日本のスポーツ競技が海外の賭博の対象となっていること、近年相次いだ賭博やオンラインカジノを巡る問題が挙げられている。",
+      "startOffset": 302,
+      "endOffset": 366,
+      "behavior": "報道は背景として海外賭博の対象化と賭博・オンラインカジノ問題を挙げている",
+      "topic": "背景"
+    },
+    {
+      "observationId": "obs_1c2b31ab206e06d3",
+      "documentId": "doc_e21f901ce4c48097",
+      "externalRef": "passage-news",
+      "quote": "選手が故意に負けるといった不正操作を禁止し、対象にはコーチや審判員らも含まれる。",
+      "startOffset": 369,
+      "endOffset": 409,
+      "behavior": "選手の故意の敗退などの不正操作を禁止し、対象にコーチや審判員を含む",
+      "topic": "禁止行為"
+    },
+    {
+      "observationId": "obs_23e680ce032fd8c5",
+      "documentId": "doc_e21f901ce4c48097",
+      "externalRef": "passage-news",
+      "quote": "第三者が選手らに要求・教唆することも禁じる。",
+      "startOffset": 409,
+      "endOffset": 431,
+      "behavior": "第三者による選手らへの要求・教唆も禁止される",
+      "topic": "禁止行為"
+    },
+    {
+      "observationId": "obs_1c59381355699186",
+      "documentId": "doc_e21f901ce4c48097",
+      "externalRef": "passage-news",
+      "quote": "罰則は設けない。",
+      "startOffset": 431,
+      "endOffset": 439,
+      "behavior": "法に罰則は設けられていない",
+      "topic": "罰則"
+    },
+    {
+      "observationId": "obs_92d56ed877358ec2",
+      "documentId": "doc_e21f901ce4c48097",
+      "externalRef": "passage-news",
+      "quote": "文部科学相が対策の基本方針を策定する。",
+      "startOffset": 442,
+      "endOffset": 461,
+      "behavior": "文部科学相が基本方針を策定する",
+      "topic": "国の体制"
+    },
+    {
+      "observationId": "obs_2e0decac495b5a77",
+      "documentId": "doc_e21f901ce4c48097",
+      "externalRef": "passage-news",
+      "quote": "国が通報・相談体制を整備し、政府とスポーツ団体が連携して、不正を誘発する賭博や選手への脅迫、SNS上の中傷の情報収集を強化する。",
+      "startOffset": 461,
+      "endOffset": 525,
+      "behavior": "国が通報・相談体制を整備し、政府と団体が賭博・脅迫・SNS中傷の情報収集を強化する",
+      "topic": "実効性確保措置"
+    },
+    {
+      "observationId": "obs_52d80fb3bf6eef60",
+      "documentId": "doc_e21f901ce4c48097",
+      "externalRef": "passage-news",
+      "quote": "文部科学省・法務省・警察庁などで構成する「スポーツ競技不正対策推進会議」を設置し、スポーツ団体との連携・情報共有を図る。",
+      "startOffset": 528,
+      "endOffset": 588,
+      "behavior": "文科省・法務省・警察庁などによる推進会議を設置し、団体との連携・情報共有を図る",
+      "topic": "国の体制"
+    },
+    {
+      "observationId": "obs_3a25bc475188fa7a",
+      "documentId": "doc_e21f901ce4c48097",
+      "externalRef": "passage-news",
+      "quote": "施行は2027年4月1日。",
+      "startOffset": 591,
+      "endOffset": 604,
+      "behavior": "施行日は2027年4月1日",
+      "topic": "施行"
+    },
+    {
+      "observationId": "obs_5c2eab0ce1a09d1f",
+      "documentId": "doc_e21f901ce4c48097",
+      "externalRef": "passage-news",
+      "quote": "スポーツ界ではサッカーやバスケットボールのスポーツ振興くじの対象競技を広げる動きがあり、新たな財源確保が目的だが八百長や賭博につながるとの懸念は根強く、今回の新法が公正性を担保する方策の一つになるとの見方がある（共同通信）。",
+      "startOffset": 607,
+      "endOffset": 719,
+      "behavior": "共同通信は、くじ対象競技拡大の動きと懸念、新法が公正性担保策の一つとなるとの見方を報じている",
+      "topic": "関連動向・論点"
+    },
+    {
+      "observationId": "obs_55657fd93ef20b16",
+      "documentId": "doc_2f630973f8bf7a08",
+      "externalRef": "basic-act-2025",
+      "quote": "2025年のスポーツ基本法改正で「スポーツの公正及び公平の確保等」の節が整備され、第29条の2「スポーツに係る競技の不正な操作等の防止」が新設された。",
+      "startOffset": 246,
+      "endOffset": 321,
+      "behavior": "2025年のスポーツ基本法改正で、公正及び公平の確保等の節が整備され、第29条の2が新設されたと記載されている。",
+      "topic": "基本法改正と第29条の2新設"
+    },
+    {
+      "observationId": "obs_b4f5504a3eea01f7",
+      "documentId": "doc_2f630973f8bf7a08",
+      "externalRef": "basic-act-2025",
+      "quote": "国は、スポーツ団体と連携して、スポーツに係る競技の不正な操作その他これに関連する違法行為又は不正行為によりスポーツにおける公正な環境が害されることのないよう、必要な措置を講ずるよう努めるものとする。",
+      "startOffset": 335,
+      "endOffset": 434,
+      "behavior": "第29条の2は、国がスポーツ団体と連携し、競技の不正操作等で公正な環境が害されないよう必要な措置を講ずる努力義務を定めている。",
+      "topic": "第29条の2の内容"
+    },
+    {
+      "observationId": "obs_cb228e3eb63d1dc3",
+      "documentId": "doc_2f630973f8bf7a08",
+      "externalRef": "basic-act-2025",
+      "quote": "これは国の努力義務を定めた規定であり、通報・相談体制や情報共有などの具体的な施策までは定めていなかった。",
+      "startOffset": 437,
+      "endOffset": 489,
+      "behavior": "同条は国の努力義務規定であり、通報・相談体制や情報共有などの具体的施策までは定めていなかったと記載されている。",
+      "topic": "既存規定の範囲"
+    },
+    {
+      "observationId": "obs_f7afaa4194f8caf8",
+      "documentId": "doc_2f630973f8bf7a08",
+      "externalRef": "basic-act-2025",
+      "quote": "今回の新法はこの具体化に位置づけられる。",
+      "startOffset": 489,
+      "endOffset": 509,
+      "behavior": "資料は、新法を第29条の2の具体化と位置づけている。新法自体の禁止事項、国の体制、罰則の有無、関係者への影響は資料に記載がない。",
+      "topic": "新法の位置づけ"
+    },
+    {
+      "observationId": "obs_59404ca7a649fc07",
+      "documentId": "doc_0f9198adb0a2789c",
+      "externalRef": "legislative-process",
+      "quote": "第222回国会（臨時会）、法律案（衆法）提出番号7、提出者は文部科学委員長（委員会発議）。",
+      "startOffset": 216,
+      "endOffset": 261,
+      "behavior": "第222回国会(臨時会)の衆法・提出番号7の法律案で、提出者は文部科学委員長(委員会発議)と記載されている。",
+      "topic": "提出経緯"
+    },
+    {
+      "observationId": "obs_ac0f96e22aa98328",
+      "documentId": "doc_0f9198adb0a2789c",
+      "externalRef": "legislative-process",
+      "quote": "2026年12月1日、衆議院本会議で全会一致で可決され、参議院に送付された。",
+      "startOffset": 264,
+      "endOffset": 302,
+      "behavior": "2026年12月1日に衆議院本会議で全会一致で可決され、参議院に送付された。",
+      "topic": "衆議院での審議"
+    },
+    {
+      "observationId": "obs_436f202a264a8c0c",
+      "documentId": "doc_0f9198adb0a2789c",
+      "externalRef": "legislative-process",
+      "quote": "衆議院文部科学委員会では、スポーツベッティングの拡大を背景に、2025年改正スポーツ基本法第29条の2を受けて具体的な法制度整備が求められていることが起草の趣旨として説明された。",
+      "startOffset": 305,
+      "endOffset": 394,
+      "behavior": "衆議院文部科学委員会で、起草の趣旨として、スポーツベッティングの拡大を背景に、2025年改正スポーツ基本法第29条の2を受けた法制度整備の必要性が説明された。",
+      "topic": "起草の趣旨"
+    },
+    {
+      "observationId": "obs_5a7f65fbef4c9633",
+      "documentId": "doc_0f9198adb0a2789c",
+      "externalRef": "legislative-process",
+      "quote": "超党派のスポーツ議員連盟が立案した議員立法であることが報じられている。",
+      "startOffset": 397,
+      "endOffset": 432,
+      "behavior": "超党派のスポーツ議員連盟が立案した議員立法であると報じられている。",
+      "topic": "立案主体"
+    },
+    {
+      "observationId": "obs_92971b5dc80a7ec3",
+      "documentId": "doc_0f9198adb0a2789c",
+      "externalRef": "legislative-process",
+      "quote": "2026年12月23日に参議院本会議で可決・成立した（時事通信・共同通信の報道による）。",
+      "startOffset": 435,
+      "endOffset": 479,
+      "behavior": "2026年12月23日に参議院本会議で可決・成立したと、時事通信・共同通信の報道として記されている。",
+      "topic": "成立"
+    },
+    {
+      "observationId": "obs_00faf76441686966",
+      "documentId": "doc_0f9198adb0a2789c",
+      "externalRef": "legislative-process",
+      "quote": "参議院ページの審議情報は2026-12-01現在で、12月23日の成立は報道で確認",
+      "startOffset": 166,
+      "endOffset": 207,
+      "behavior": "参議院ページの審議情報は2026年12月1日時点で、12月23日の成立は報道で確認したものと注記されている。",
+      "topic": "情報の時点・確認方法"
+    }
+  ],
+  "findings": [
+    {
+      "findingId": "pat_1ba55a762223ddfc",
+      "kind": "deviation",
+      "title": "禁止規定はあるが罰則がない",
+      "description": "第4条は試合等関係者による不正操作と、何人に対する要求・依頼・教唆を禁止している。一方で、条文に罰則規定はなく、報道でも「罰則は設けない」とされている。",
+      "expectation": "一般に、法律が明確な禁止規定(第4条)を置く場合、違反に対する罰則や制裁が伴うと想定されやすい(一般的な想定であり、資料に基づく根拠ではない)。",
+      "observationIds": [
+        "obs_1c59381355699186",
+        "obs_23e680ce032fd8c5",
+        "obs_427264ff6f46bfe9",
+        "obs_86e0d56a4e618965"
+      ]
+    },
+    {
+      "findingId": "pat_2abf04d7b9d3f6da",
+      "kind": "deviation",
+      "title": "何人にも及ぶ禁止と、団体の自主性・自律性の重視",
+      "description": "基本理念は団体の自主性・自律性の確保と競技の多様性への配慮を掲げている。団体や選手には努力義務が課され、団体の規則整備への支援が中心になっている。国は基本方針の策定、通報・相談体制、情報共有、会議体の設置で関与する。",
+      "expectation": "禁止の名宛人が「何人も」と広い場合、国による直接的な執行や強い介入が組み込まれると想定されうる(仮説)。",
+      "observationIds": [
+        "obs_1f184838c5d554f5",
+        "obs_2527c179c8df00f7",
+        "obs_332f20b7a2ca51d4",
+        "obs_86e0d56a4e618965",
+        "obs_92ddb7d596709c5c"
+      ]
+    },
+    {
+      "findingId": "pat_51c886280fc9009f",
+      "kind": "deviation",
+      "title": "不正操作の定義の広さと関連違法行為への対応",
+      "description": "定義は「そのために相当の行為をしないこと」という不作為も含む。「試合等関係者」には団体役職員など影響を及ぼし得る者が広く入る。関連違法行為等には、賭博、脅迫、試合等に影響を及ぼす目的のネット上の誹謗中傷までが含まれる。対策の中心は取締り強化と情報収集にある。",
+      "expectation": "八百長の対象を選手の故意の敗退などに限るなら、定義は試合結果への直接の操作にとどまると想定される(仮説)。",
+      "observationIds": [
+        "obs_13565d4a032aa159",
+        "obs_2e0decac495b5a77",
+        "obs_3841316dab596f7e",
+        "obs_be1f9f4560f47500",
+        "obs_fa14bf6109391111"
+      ]
+    },
+    {
+      "findingId": "pat_af1a94fa1aaca5fa",
+      "kind": "deviation",
+      "title": "2025年改正の努力義務規定と新法の具体化の差",
+      "description": "第29条の2は国の努力義務にとどまり、通報・相談体制や情報共有などの具体策は定めていなかった。新法はその具体化と位置づけられている。ただし新法自体も、財政措置などを努力義務の形で定めている。",
+      "expectation": "スポーツ基本法第29条の2の新設後は、具体策まで整うと想定されうる(仮説)。",
+      "observationIds": [
+        "obs_092302ac50824c42",
+        "obs_55657fd93ef20b16",
+        "obs_b4f5504a3eea01f7",
+        "obs_cb228e3eb63d1dc3",
+        "obs_f7afaa4194f8caf8"
+      ]
+    },
+    {
+      "findingId": "pat_b488a4401de8c380",
+      "kind": "deviation",
+      "title": "スポーツ振興くじ拡大の動きと不正対策の緊張",
+      "description": "サッカーやバスケットボールのくじ対象競技を広げる動きがあり、財源確保が目的とされる。八百長や賭博につながるとの懸念は根強く、新法は公正性を担保する方策の一つとの見方が報じられている。",
+      "expectation": "賭博に関連する不正の懸念が背景にあるなら、賭け対象となる競技の拡大には慎重になると想定されうる(仮説)。",
+      "observationIds": [
+        "obs_3457a1c2084f89b0",
+        "obs_436f202a264a8c0c",
+        "obs_5c2eab0ce1a09d1f"
+      ]
+    },
+    {
+      "findingId": "pat_f44e7b54c6948540",
+      "kind": "deviation",
+      "title": "成立日の確認方法に時点のずれがある",
+      "description": "参議院ページの審議情報は2026年12月1日時点のままである。12月23日の成立は時事通信・共同通信などの報道で確認したものと注記されている。",
+      "expectation": "成立日を断定するには、国会の公式記録で成立が確認できると期待される(仮説)。",
+      "observationIds": [
+        "obs_00faf76441686966",
+        "obs_2ae3d63390c0108c",
+        "obs_92971b5dc80a7ec3",
+        "obs_ac0f96e22aa98328"
+      ]
+    },
+    {
+      "findingId": "pat_d98127076fd8b3f0",
+      "kind": "repetition",
+      "title": "禁止対象は不正操作と第三者の要求・教唆の二層構造(複数資料で一致)",
+      "description": "条文と報道が、試合等関係者(選手・コーチ・審判員・団体役職員等)による不正操作の禁止と、何人に対する要求・依頼・教唆の禁止を一致して記す。定義は『不正な利益目的で経過・結果に不当な影響を及ぼす行為(または相応の行為をしないこと)』。解釈:禁止の名宛人が広い。未確認:『何人も』の第三者への規律が、罰則なしでどう働くか。",
+      "observationIds": [
+        "obs_1c2b31ab206e06d3",
+        "obs_23e680ce032fd8c5",
+        "obs_3841316dab596f7e",
+        "obs_86e0d56a4e618965",
+        "obs_be1f9f4560f47500"
+      ]
+    },
+    {
+      "findingId": "pat_e6afdc6ed971fdfb",
+      "kind": "repetition",
+      "title": "罰則なしの確認と、実効性を支える非刑罰的手段の反復",
+      "description": "条文要旨と報道の双方が罰則がないことを記す。一方、実効性に関わる手段として、通報・相談体制と不利益取扱い配慮、情報共有、情報収集・分析、団体への規則整備支援、研修・啓発、紛争解決への配慮が繰り返し挙がる。解釈:制裁ではなく、体制整備・情報・団体の自律的処分への支援に依拠する設計。仮説:団体の内部規則や処分が実質的な抑止力になる。これは資料からは検証できない。反証する観察としては、施行後に通報が少ない場合や、団体の処分が機能しない場合が考えられる。",
+      "observationIds": [
+        "obs_13565d4a032aa159",
+        "obs_151d05d9fb1af210",
+        "obs_1c59381355699186",
+        "obs_1f184838c5d554f5",
+        "obs_2e0decac495b5a77",
+        "obs_427264ff6f46bfe9",
+        "obs_5c2bd060a0ec1159",
+        "obs_94657abde301d4e2",
+        "obs_d12bebb658a84761"
+      ]
+    },
+    {
+      "findingId": "pat_781a2861e9e15313",
+      "kind": "repetition",
+      "title": "国の体制:文科大臣の基本方針と省庁横断の会議体・関係者会議",
+      "description": "文科大臣の基本方針策定、文科省・法務省・警察庁等による推進会議、センター・団体等による関係者会議が、条文と報道で重複して確認できる。関連違法行為(賭博・脅迫・誹謗中傷)への取締り強化や情報収集は、警察・法務の関与と整合する。ただし権限の具体的な内容や予算規模は資料にない。",
+      "observationIds": [
+        "obs_092302ac50824c42",
+        "obs_0f7d913bd68641e7",
+        "obs_13565d4a032aa159",
+        "obs_2527c179c8df00f7",
+        "obs_52d80fb3bf6eef60",
+        "obs_92d56ed877358ec2",
+        "obs_e99459095820e2a7",
+        "obs_fa14bf6109391111"
+      ]
+    },
+    {
+      "findingId": "pat_17229cae8621f2c3",
+      "kind": "repetition",
+      "title": "自主性尊重と努力義務中心の枠組み",
+      "description": "基本理念で団体の自主性・自律性と多様性への配慮を掲げ、国・自治体の責務や団体・関係者の努力、財政措置も努力義務の形をとる。禁止規定(第4条)と、努力義務・支援中心の他条文との対比が見られる。解釈:団体への影響は、義務的負担よりも規則整備や研修などの対応圧力として現れる可能性がある。実際の影響は資料に記載がない。",
+      "observationIds": [
+        "obs_092302ac50824c42",
+        "obs_1f184838c5d554f5",
+        "obs_332f20b7a2ca51d4",
+        "obs_5c2bd060a0ec1159",
+        "obs_92ddb7d596709c5c"
+      ]
+    },
+    {
+      "findingId": "pat_6f18aba9c3780c11",
+      "kind": "repetition",
+      "title": "賭博・ベッティング拡大を背景とする立法動機と、基本法29条の2の具体化",
+      "description": "報道、起草趣旨、基本法改正の記述が、賭博・オンラインカジノ・スポーツベッティングを背景として挙げる。新法は2025年改正基本法29条の2(努力義務のみ)の具体化と位置づけられる。関連して、くじ対象競技拡大への懸念と、新法が公正性担保策になるとの見方も報じられる。因果関係は未確認で、背景は説明であり効果の証拠ではない。",
+      "observationIds": [
+        "obs_3457a1c2084f89b0",
+        "obs_436f202a264a8c0c",
+        "obs_55657fd93ef20b16",
+        "obs_5c2eab0ce1a09d1f",
+        "obs_b4f5504a3eea01f7",
+        "obs_cb228e3eb63d1dc3",
+        "obs_f7afaa4194f8caf8"
+      ]
+    },
+    {
+      "findingId": "pat_65bed78f622863ec",
+      "kind": "repetition",
+      "title": "成立日・施行日・立案過程の複数ソース一致と情報時点の制約",
+      "description": "成立日(2026-12-23、参院本会議)は複数報道で一致する。施行は2027年4月1日で、条文と報道が一致する。議員立法(超党派議連立案、委員長提出)で、衆院では全会一致で可決された。一方、参議院ページは12月1日時点で、成立は報道による確認である。施行までの準備期間に、基本方針などがどう整備されるかは未確認。",
+      "observationIds": [
+        "obs_00faf76441686966",
+        "obs_2ae3d63390c0108c",
+        "obs_3a25bc475188fa7a",
+        "obs_59404ca7a649fc07",
+        "obs_5a7f65fbef4c9633",
+        "obs_92971b5dc80a7ec3",
+        "obs_ac0f96e22aa98328",
+        "obs_bb730e70eb8803e7"
+      ]
+    }
+  ],
+  "metrics": {
+    "contextReduction": {
+      "beforeDocuments": 4,
+      "afterDocuments": 4,
+      "beforeCharacters": 3004,
+      "afterCharacters": 3000,
+      "beforeEstimatedTokens": 1502,
+      "afterEstimatedTokens": 1500,
+      "droppedPassages": {}
+    },
+    "totalObservationCandidates": 38,
+    "groundedObservations": 38,
+    "unsupportedClaimRate": 0,
+    "patternCount": 12,
+    "traceCount": 6,
+    "totalInsightDrafts": 9,
+    "finalInsightCount": 8,
+    "insightDuplicationRate": 0.1111111111111111,
+    "evidenceCoverage": 1,
+    "counterEvidenceCoverage": 1,
+    "averageEvidencePerInsight": 13,
+    "traceBackedInsightRate": 1,
+    "qualityFlaggedInsightRate": 0.625,
+    "qualityFlagCounts": {
+      "insufficient_competing_hypotheses": 5
+    },
+    "provenance": {
+      "mode": "model_backed",
+      "model": "claude:sonnet",
+      "promptFingerprint": "b5177f0e0b387a0fbc27fce514ee7596dafa1c2abef92fd8cfd74a36f039f9d6",
+      "ruleVersion": "dataset-preanalysis/v2",
+      "deterministicObservations": 0,
+      "deterministicComparisons": 0
+    },
+    "usage": {
+      "calls": 26,
+      "promptTokens": 58,
+      "completionTokens": 31909,
+      "totalTokens": 31967
+    }
+  }
+}
